@@ -1,7 +1,7 @@
 # Scrum Stuff
 
-Vision Statement 
-Product Roadmap
+Vision Statement  
+Product Roadmap  
 
 # Developer Stuff
 
@@ -10,4 +10,4 @@ Product Roadmap
 
 # DevOps Stuff
 
-Production Docker Compose Configuration
+Production Docker Compose Configuration  
