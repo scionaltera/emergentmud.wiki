@@ -1,7 +1,7 @@
 # Scrum Stuff
 
-[Vision Statement](https://bitbucket.org/scionaltera/emergentmud/wiki/Vision%20Statement)  
-[Product Roadmap](https://bitbucket.org/scionaltera/emergentmud/wiki/Product%20Roadmap)  
+Vision Statement 
+Product Roadmap
 
 # Developer Stuff
 
@@ -10,4 +10,4 @@
 
 # DevOps Stuff
 
-[Production Docker Compose Configuration](https://bitbucket.org/scionaltera/emergentmud/wiki/Production%20Docker%20Compose%20Configuration)
+Production Docker Compose Configuration
