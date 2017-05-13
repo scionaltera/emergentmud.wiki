@@ -3,7 +3,7 @@ Traditionally in a Scrum model your product roadmap would be divided into quarte
 
 The roadmap will be updated and revised at least twice a year to reflect feedback from users and changing project goals. Looking farther ahead brings more uncertainty about that feature.
 
-## 1. Playable World (80% Complete)
+## 1. Playable World (60% Complete)
 1. Communication
 1. Administrative Features
 1. Area Generation
