@@ -4,49 +4,54 @@ Traditionally in a Scrum model your product roadmap would be divided into quarte
 The roadmap will be updated and revised at least twice a year to reflect feedback from users and changing project goals. Looking farther ahead brings more uncertainty about that feature.
 
 ## 1. Playable World (in progress)
-1. Communication
+1. -Communication-
 1. Administrative Features
-1. Area Generation
-1. Production Deployment
-1. Help File Generation
+1. -Area Generation-
+1. -Production Deployment-
+1. -Help File Generation-
 1. Refactors for Performance and Scale
 
-## 2. People
+## 2. The Environment
 1. Bodies of Water
 1. Plants and Trees
 1. Minerals, Metals and Other Natural Resources
-1. Character Attributes
-1. NPCs and Animals
-1. Items and Equipment
+1. Animals
 
-## 3. Civilization
+## 3. The Cosmos
+1. Day/Night Cycle
+1. Seasons
+1. Weather
+
+## 4. Adventuring
+1. Character Attributes
 1. Skills
+1. Equipment
+
+## 5. Non Player Characters
+1. Species
 1. Planning AI
-1. Shops and Vendors
+1. Pets and Mounts
 1. Combat
-1. Contracts
+
+## 6. Civilization
+1. Buildings
+1. Shops/Vendors
 1. Societies
+1. Contracts
 1. Laws
 
-## 4. The Environment
-1. Day/Night Cycle
-1. Weather
-1. Seasons
-1. Buildings
-1. Economy Background Simulation
-
-## 5. Mysticism
+## 7. Mysticism
 1. Magic
 1. Religion
 1. Families, Clans and Guilds
-1. Pets and Mounts
 
-## 6. Story
+## 7. Story
 1. Encyclopedia Generation
 1. History Generation
 1. Large Scale Story Engine
 
 ## 7. Misc
-1. Admin Metrics
+1. Large Scale Economy Simulation
 1. PvP Arena
 1. Natural Language Command Parser
+1. Admin Metrics
