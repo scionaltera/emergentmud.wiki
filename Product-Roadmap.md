@@ -3,7 +3,7 @@ Traditionally in a Scrum model your product roadmap would be divided into quarte
 
 Additionally, this roadmap will be updated and revised at least twice a year to reflect feedback from users and changing project goals. Looking farther ahead brings more uncertainty about that feature.
 
-## Playable World (currently under development)
+## 1. Playable World (currently under development)
 1. Communication
 1. Administrative Features
 1. Area Generation
@@ -11,7 +11,7 @@ Additionally, this roadmap will be updated and revised at least twice a year to 
 1. Help File Generation
 1. Split Driver and Library
 
-## People
+## 2. People
 1. Character Attributes
 1. NPCs and Animals
 1. Plants and Trees
@@ -19,7 +19,7 @@ Additionally, this roadmap will be updated and revised at least twice a year to 
 1. Items and Equipment
 1. Bodies of Water
 
-## Civilization
+## 3. Civilization
 1. Combat
 1. Skills
 1. Buildings
@@ -27,7 +27,7 @@ Additionally, this roadmap will be updated and revised at least twice a year to 
 1. Planning AI
 1. Societies
 
-## The Environment
+## 4. The Environment
 1. Day/Night Cycle
 1. Weather
 1. Seasons
@@ -35,17 +35,17 @@ Additionally, this roadmap will be updated and revised at least twice a year to 
 1. Laws
 1. Economy Background Simulation
 
-## Mysticism
+## 5. Mysticism
 1. Magic
 1. Religion
 1. Families, Clans and Guilds
 1. Pets and Mounts
 
-## Story
+## 6. Story
 1. Encyclopedia Generation
 1. History Generation
 1. Story Engine
 
-## Misc
+## 7. Misc
 1. Admin Metrics
 1. PvP Arena
