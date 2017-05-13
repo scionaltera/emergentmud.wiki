@@ -45,12 +45,12 @@ The roadmap will be updated and revised at least twice a year to reflect feedbac
 1. Religion
 1. Families, Clans and Guilds
 
-## 7. Story
+## 8. Story
 1. Encyclopedia Generation
 1. History Generation
 1. Large Scale Story Engine
 
-## 7. Misc
+## 9. Misc
 1. Large Scale Economy Simulation
 1. PvP Arena
 1. Natural Language Command Parser
