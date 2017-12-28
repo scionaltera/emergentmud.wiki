@@ -3,55 +3,53 @@ Traditionally in a Scrum model your product roadmap would be divided into quarte
 
 The roadmap will be updated and revised at least twice a year to reflect feedback from users and changing project goals. Looking farther ahead brings more uncertainty about that feature.
 
-## 1. Playable World (90% Complete)
+## 1. Playable World (Complete)
 1. ~Communication~
-1. Administrative Features
+1. ~Administrative Features~ (Initial features complete, enhancements ongoing as needed)
 1. ~Basic Area Generation~
 1. ~Production Deployment~
 1. ~Help File Generation~
-1. Refactors for Performance and Scale
+1. _Refactors for Performance and Scale_ (Postponed)
 
-## 2. The Environment (10% Complete)
-1. Bodies of Water
-1. Plants and Trees
-1. Minerals, Metals and Other Natural Resources
+## 2. The Environment (In Progress)
+1. Bodies of Water (In Progress)
+1. NPCs
+1. Character Attributes
+1. Equipment
 1. Animals
 
-## 3. The Cosmos
-1. Day/Night Cycle
-1. Seasons
-1. Weather
-
-## 4. Adventuring
-1. Character Attributes
+## 3. Adventuring
 1. Skills
-1. Equipment
-
-## 5. Non Player Characters
-1. Species
+1. Basic Combat
 1. Planning AI
-1. Pets and Mounts
-1. Combat
+1. Improved Command Parser
+
+## 4. The Cosmos
+1. Buildings
+1. Shops and Vendors
+1. Day/Night Cycle
+1. Weather
+1. Seasons
+
+## 5. Mysticism
+1. Plants
+1. Natural Resources, Minerals, Metals
+1. Religions
+1. Magic
 
 ## 6. Civilization
-1. Buildings
-1. Shops/Vendors
-1. Societies
 1. Contracts
+1. Societies
 1. Laws
+1. Families/Clans/Guilds/Orders
+1. Pets and Mounts
 
-## 7. Mysticism
-1. Magic
-1. Religion
-1. Families, Clans and Guilds
-
-## 8. Story
+## 7. Story
 1. Encyclopedia Generation
-1. History Generation
 1. Large Scale Story Engine
+1. History Generation
 
 ## 9. Misc
+1. Admin Metrics (In progress as needed)
 1. Large Scale Economy Simulation
 1. PvP Arena
-1. Natural Language Command Parser
-1. Admin Metrics
