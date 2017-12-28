@@ -49,7 +49,7 @@ The roadmap will be updated and revised at least twice a year to reflect feedbac
 1. Large Scale Story Engine
 1. History Generation
 
-## 9. Misc
+## 8. Misc
 1. Admin Metrics (In progress as needed)
 1. Large Scale Economy Simulation
 1. PvP Arena
