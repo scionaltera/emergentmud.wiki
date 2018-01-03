@@ -6,7 +6,7 @@
 # Developer Stuff
 
 [Project Tracker](https://tree.taiga.io/project/scionaltera-emergentmud/backlog)  
-[Development Blog](http://blog.emergentmud.com/)  
+[Development Blog](https://emergentmud.blogspot.com/)  
 
 # DevOps Stuff
 
