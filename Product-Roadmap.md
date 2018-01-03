@@ -8,10 +8,9 @@ For more detail about the work that is currently in progress, please see the [pr
 ## 1. Playable World (Complete)
 1. ~Communication~
 1. ~Administrative Features~ (Initial features complete, enhancements ongoing as needed)
-1. ~Basic Area Generation~
+1. ~Basic Area Generation~ (Currently revisiting)
 1. ~Production Deployment~
 1. ~Help File Generation~
-1. _Refactors for Performance and Scale_ (Postponed)
 
 ## 2. The Environment (In Progress)
 1. Bodies of Water (In Progress)
@@ -52,6 +51,7 @@ For more detail about the work that is currently in progress, please see the [pr
 1. History Generation
 
 ## 8. Misc
-1. Admin Metrics (In progress as needed)
+1. _Admin Metrics_ (In progress as needed)
+1. _Refactors for Performance and Scale_ (In progress as needed)
 1. Large Scale Economy Simulation
 1. PvP Arena
