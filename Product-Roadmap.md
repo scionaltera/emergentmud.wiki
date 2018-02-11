@@ -50,7 +50,7 @@ For more detail about the work that is currently in progress, please see the [pr
 1. Large Scale Story Engine
 1. History Generation
 
-## 8. Misc
+## 8. Misc (Items from this release may be done at any time, on an as-needed basis.)
 1. _Admin Metrics_ (In progress as needed)
 1. _Refactors for Performance and Scale_ (In progress as needed)
 1. Large Scale Economy Simulation
