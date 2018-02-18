@@ -10,6 +10,6 @@
 # Developer Resources
 
 [[Running EmergentMUD Locally]]  
-[[Local EmergentMUD Development]]  
-[[Production Deployment]]  
+[[Developing EmergentMUD Locally]]  
+[[Deploying EmergentMUD]]  
 [[Production Docker Compose Configuration]]  
