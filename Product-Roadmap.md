@@ -2,27 +2,27 @@ Traditionally in a Scrum model your product roadmap would be divided into quarte
 
 The roadmap will be updated and revised at least twice a year to reflect feedback from users and changing project goals. Looking farther ahead brings more uncertainty about that feature.
 
-For more detail about the work that is currently in progress, please see the [product backlog](https://tree.taiga.io/project/scionaltera-emergentmud/backlog) in Taiga.
+For more detail about the work that is currently in progress, please see the open [projects](https://github.com/scionaltera/emergentmud/projects) and [issues](https://github.com/scionaltera/emergentmud/issues).
 
 ## 1. Playable World (Complete)
 1. ~Communication~
-1. ~Administrative Features~ (Initial features complete, enhancements ongoing as needed)
-1. ~Basic Area Generation~ (Currently revisiting)
+1. ~Administrative Features~
+1. ~Basic Area Generation~
 1. ~Production Deployment~
 1. ~Help File Generation~
 
 ## 2. The Environment (In Progress)
-1. Bodies of Water (In Progress)
-1. NPCs
 1. Character Attributes
-1. Equipment
 1. Animals
+1. NPCs
+1. Equipment
+1. Bodies of Water
 
 ## 3. Adventuring
+1. Improved Command Parser
 1. Skills
 1. Basic Combat
 1. Planning AI
-1. Improved Command Parser
 
 ## 4. The Cosmos
 1. Buildings
