@@ -1,7 +1,7 @@
 ## Required Tools
 If you want to run a copy of EmergentMUD locally from the public Docker image, you need to have [Docker](https://www.docker.com/products/docker) installed. Make sure that when you install Docker on your machine you also get [Docker Compose](https://docs.docker.com/compose/). In most cases the installer will install both tools for you at once.
 
-EmergentMUD is a large, complex piece of software. These instructions assume that you are familiar with using the command line or terminal for typing commands in on your machine, that you have a working network connection, a Java IDE such as `IntelliJ IDEA`, a web browser, and that you are comfortable with installing software.
+EmergentMUD is a large, complex piece of software. These instructions assume that you are familiar with using the command line or terminal for typing commands in on your machine, that you have a working network connection, a programmer's text editor such as Atom, or Vim, a web browser, and that you are comfortable with installing software.
 
 ## Required Configuration
 Make an empty directory somewhere on your computer, where you want the MUD's files to live. You'll need to create two new text files in that directory: `secrets.env` and `docker-compose.yaml`.
