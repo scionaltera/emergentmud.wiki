@@ -1,0 +1,9 @@
+EmergentMUD's map is continually expanded as players explore the boundaries of the game. It is placed on a [Cartesian coordinate system](https://en.wikipedia.org/wiki/Cartesian_coordinate_system), where each room is a point with `(x, y, z)` coordinates. The world is essentially flat; newly generated rooms are always at `z = 0`. The `z` axis is reserved for things like stairs in multi-story buildings where the movement would be truly vertical up or down. Whether you're standing at the bottom of the ocean or at the top of the highest mountain, you're still at `z = 0`.
+
+Movement in EmergentMUD is simply moving from one point to a different one. Most movement is from a point to an adjacent point.
+
+Each zone is simply a rectangle of arbitrary size. Whenever a player steps off the edge of a zone into a point that is not inside any zone, a new rectangle is created. The boundaries of the rectangle are expanded randomly, avoiding overlapping with existing zones, to grow within the available space.
+
+The rooms within a zone are constructed using the [Growing Tree Algorithm](http://weblog.jamisbuck.org/2011/1/27/maze-generation-growing-tree-algorithm) borrowed from Jamis Buck's blog. They are [relaxed blockwise](http://weblog.jamisbuck.org/2015/10/31/mazes-blockwise-geometry.html) mazes, also a concept from the same blog. The maze is generated on demand when the zone rectangle is grown, and the rooms are all saved in a batch.
+
+The "missing" rooms in each zone are considered to be impassable due to walls, thick trees, slopes, wetlands, etc. All the same kinds of things in nature that would be obstacles in real life. In the future it will be possible to unblock some of those rooms by clearing forests and leveling the land to make room for buildings and roads.
