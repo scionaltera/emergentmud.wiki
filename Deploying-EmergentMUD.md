@@ -4,8 +4,6 @@ I recommend registering both a production and a test app in Facebook and Google.
 
 Facebook has built in functionality for creating a "test" version of your application in their console, while for Google you just need to generate two sets of credentials for your application. Put one `secrets.env` on your production box and the other in your dev environment, and you're all set.
 
-In Google you can simply create two sets of credentials for the same application.
-
 ### Data Store
 The Docker container for the [MongoDB](https://www.mongodb.com) data store is sufficient for development but is **not configured for security or performance** at all. It is just the default container off the web. On my machine it [complains about Transparent Huge Pages being enabled](https://www.digitalocean.com/company/blog/transparent-huge-pages-and-alternative-memory-allocators/) and will most likely gobble up large amounts of memory and eventually crash if you just leave them running long term. So far though, that's exactly what I've been doing and it has worked out well enough. I expect that will change when there is a regular player base.
 
