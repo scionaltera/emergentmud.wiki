@@ -12,4 +12,4 @@
 [[Running EmergentMUD Locally]]  
 [[Developing EmergentMUD Locally]]  
 [[Deploying EmergentMUD]]  
-[[Production Docker Compose Configuration]]  
+[[Example Production Configuration]]  
