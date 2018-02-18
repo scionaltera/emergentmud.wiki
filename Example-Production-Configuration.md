@@ -1,10 +1,12 @@
 # INSTRUCTIONS
 
-While this is not "exactly" the same as the docker-compose file I use for the production EmergentMUD, it is very close. The real one just has a few other websites that I run added to it. I use letsencrypt certificates for those, but not for EmergentMUD (until the certificate I bought expires).
+This configuration uses docker-compose to start up EmergentMUD, MongoDB, an nginx reverse proxy to handle incoming HTTPS connections, and a [Let's Encrypt](https://letsencrypt.org) agent to automatically renew your SSL certificate before it expires.
 
-To run this, I have a directory with docker-compose.yaml in it. There are also a few sub-directories and files. You will need to create the directories so that your Docker containers have their volumes, and be sure to put the secrets file.
+To run this, I have a directory with docker-compose.yaml in it. You don't actually need the MUD's source code since you're just going to pull the Docker container from Docker Hub. If you have a customized version of EmergentMUD you will need to pull your container from wherever you host it (Docker Hub, AWS ECR, Quay.io, etc.)
 
-Be sure to write in your MUD's name and your email address in the blanks toward the end of the file. You will need to have a domain name, not just an IP address, for this to work properly.
+There are also a few sub-directories and files listed below. You will need to create the directories so that your Docker containers have their volumes, and be sure to put your `secrets.env` in there too.
+
+Write in your MUD's name and your email address in the blanks toward the end of the file. You will need to have registered a domain name, not just an IP address, for this to work properly.
 
 To start everything up, the command I use is:
 ```bash
@@ -19,18 +21,17 @@ That will start everything "detached" but also follow the logs, so it looks the 
 /nginx/
 /nginx/certs                 <-- letsencrypt stores certificate files here
 /nginx/templates/
-/nginx/templates/nginx.tmpl  <-- template for nginx virtual host configurations
+/nginx/templates/nginx.tmpl  <-- template for nginx virtual host configurations (see below)
 
 /emergentmud/
 /emergentmud/secrets.env     <-- contains the MUD's secrets
 /emergentmud/mongo/          <-- contains all of MongoDB's files (you can leave it empty)
-/emergentmud/redis/          <-- contains all of Redis' files (you can leave it empty)
 ```
 
 ## docker-compose.yaml
 ```yaml
 # EmergentMUD - A modern MUD with a procedurally generated world.
-# Copyright (C) 2016-2017 Peter Keeler
+# Copyright (C) 2016-2018 Peter Keeler
 #
 # This file is part of EmergentMUD.
 #
@@ -55,7 +56,7 @@ services:
     image: nginx
     container_name: nginx
     ports:
-     - "80:80"
+     - "80:80" # nginx will redirect HTTP requests to HTTPS.
      - "443:443"
     volumes:
      - ./nginx/certs:/etc/nginx/certs
@@ -90,7 +91,6 @@ services:
     image: scionaltera/emergentmud:latest
     ports:
      - "8080"
-     - "5005:5005" # <-- you should turn this debug port off for your real game by commenting this line
     env_file: ./emergentmud/secrets.env
     environment:
      - VIRTUAL_HOST=[your mud name here].com,www.[your mud name here].com
@@ -98,15 +98,7 @@ services:
      - LETSENCRYPT_HOST=[your mud name here].com,www.[your mud name here].com
      - LETSENCRYPT_EMAIL=[your email address here]
 
-  # EmergentMUD uses Redis to hold HTTP session information, using Spring Sessions.
-  redis:
-    image: redis
-    ports:
-     - "6379"
-    volumes:
-     - ./emergentmud/redis:/data
-
-  # EmergentMUD stores most of its data in MongoDB, using Spring Data.
+  # EmergentMUD stores its data in MongoDB, using Spring Data.
   mongo:
     image: mongo
     ports:
