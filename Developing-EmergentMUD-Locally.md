@@ -6,7 +6,11 @@ The code is built using the [Gradle wrapper](https://docs.gradle.org/current/use
 1. Docker and Docker Compose.
 
 ## Required Configuration
-The configurable settings for integrating with Facebook and Google are stored in a file called `secrets.env`. There is a sample of this file included in the git repository which you will need to rename and fill out the information for your integrations. In order to get the API tokens you will need to register your application on the developer sites for [Facebook](https://developers.facebook.com) and [Google](https://console.developers.google.com). Please remember that the OAuth secrets are *secret* and should be treated as such. Make sure not to check them in to your version control or share them with other people.
+The configurable settings for integrating with Facebook and Google are stored in a file called `secrets.env`. Because the project uses Spring Boot, the configuration can actually be provided in [many different ways](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html).
+
+There is a sample of the secrets file included in the git repository which you can rename and fill out the information for your integrations. In order to get the API tokens you will need to register your application on the developer sites for [Facebook](https://developers.facebook.com) and [Google](https://console.developers.google.com).
+
+Please remember that the OAuth secrets are *secret* and should be treated as such. Make sure not to check them in to your version control or share them with other people.
 
 ## Compiling the Project
 To start up the site after you set up the env file, you just need to run `./gradlew clean buildDocker` from the command line. That will build the project, run the tests, and finally build the Docker image. To start everything up after it's done building, type `docker-compose up`.
