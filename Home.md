@@ -1,15 +1,15 @@
-# Scrum Stuff
+# Planning
 
 [[Vision Statement]]  
 [[Product Roadmap]]  
 
-# Developer Stuff
+# Game Design
+
+[[The Map]]
+
+# Developer Resources
 
 [[Running EmergentMUD Locally]]  
 [[Local EmergentMUD Development]]  
-[Development Blog](https://emergentmud.blogspot.com/)  
-
-# DevOps Stuff
-
 [[Production Deployment]]  
 [[Production Docker Compose Configuration]]  
