@@ -1,4 +1,3 @@
-## Considerations for Production Deployments
 ### Secrets
 I recommend registering both a production and a test app in Facebook and Google. Things like allowed redirect URIs and analytics can get difficult if you don't keep dev separate from production.
 
