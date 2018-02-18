@@ -1,4 +1,3 @@
-# Product Roadmap
 Traditionally in a Scrum model your product roadmap would be divided into quarters, with the idea being to release a set of features each quarter. I have split this by "releases" but since I'm the only developer and my availability to work on the project is fairly unpredictable I am **not** aiming to complete each release in a quarter. Instead I have grouped each complete set of features together by theme. Reading from top to bottom, the sections at the top of the list will be worked on first. Each section lists its features in roughly the order they would be implemented.
 
 The roadmap will be updated and revised at least twice a year to reflect feedback from users and changing project goals. Looking farther ahead brings more uncertainty about that feature.
