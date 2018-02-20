@@ -24,16 +24,16 @@ For more detail about the work that is currently in progress, please see the ope
 1. Basic Combat
 1. Planning AI
 
-## 4. The Cosmos
+## 4. Supply Chain
+1. Plants
+1. Natural Resources, Minerals, Metals
 1. Buildings
 1. Shops and Vendors
+
+## 5. Mysticism
 1. Day/Night Cycle
 1. Weather
 1. Seasons
-
-## 5. Mysticism
-1. Plants
-1. Natural Resources, Minerals, Metals
 1. Religions
 1. Magic
 
