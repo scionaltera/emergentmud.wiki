@@ -13,8 +13,8 @@ For more detail about the work that is currently in progress, please see the ope
 
 ## 2. The Environment (In Progress)
 1. Character Attributes
-1. Animals
-1. NPCs
+1. Animals (Species)
+1. NPCs (Races)
 1. Equipment
 1. Bodies of Water
 
