@@ -13,21 +13,25 @@ The second file is called `docker-compose.yaml`. The file should look something 
 ```yaml
 version: "2"
 services:
-  mongo:
-    image: mongo
+  postgres:
+    image: postgres:9.6
     ports:
-     - "27017"
+     - "5432:5432"
+    environment:
+      POSTGRES_USER: emergentmud
+      POSTGRES_PASSWORD: emergentmud
+      POSTGRES_DB: emergentmud
   emergentmud:
     image: scionaltera/emergentmud:latest
     ports:
      - "8080:8080"
      - "5005:5005"
     links:
-     - mongo
+     - postgres
     env_file: secrets.env
 ```
 
-This file tells Docker that you want a [MongoDB](https://www.mongodb.com) instance and an EmergentMUD instance. It describes which ports to open on each, and how the networking should link together between them.
+This file tells Docker that you want a [PostgreSQL](https://www.postgresql.org/) instance and an EmergentMUD instance. It describes which ports to open on each, and how the networking should link together between them.
 
 ## Starting the Server
 The command to get everything started is `docker-compose up`. You should see it download and extract all the Docker images, then the logs will scroll by as the services start up. When they're done booting, point your browser at http://localhost:8080 (or the IP for your docker VM if you're using boot2docker) and you should see the front page for EmergentMUD. If you have configured everything correctly for OAuth in Facebook and Google, you should be able to log in and play.
