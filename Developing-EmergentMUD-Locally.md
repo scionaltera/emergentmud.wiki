@@ -15,7 +15,7 @@ Please remember that the OAuth secrets are *secret* and should be treated as suc
 To start up the site after you set up the env file, you just need to run `./gradlew clean buildDocker` from the command line. That will build the project, run the tests, and finally build the Docker image. To start everything up after it's done building, type `docker-compose up`.
 
 ## Running the Project
-The first time you run `docker-compose up` will take some time because it needs to download the MongoDB container. After they are downloaded and unpacked, you should see the logs for all of the services starting up. Once everything has started up, point your browser at `http://localhost:8080` (or your docker VM if you're using boot2docker) and you should see the front page. If you have configured everything correctly in Facebook and Google, you should be able to log in and play.
+The first time you run `docker-compose up` will take some time because it needs to download the PostgreSQL container. After they are downloaded and unpacked, you should see the logs for all of the services starting up. Once everything has started up, point your browser at `http://localhost:8080` (or your docker VM if you're using boot2docker) and you should see the front page. If you have configured everything correctly in Facebook and Google, you should be able to log in and play.
 
 ## Developing New Code
 If you want to run your own copy of EmergentMUD there are probably a thousand things you want to customize. Your best bet is going to be to fork the project on GitHub, write your new code and build your own Docker containers from your fork.
