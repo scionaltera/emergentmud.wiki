@@ -92,6 +92,8 @@ services:
     image: scionaltera/emergentmud:latest
     ports:
      - "8080"
+    links:
+     - postgres
     env_file: ./emergentmud/secrets.env
     environment:
      - VIRTUAL_HOST=[your mud name here].com,www.[your mud name here].com
