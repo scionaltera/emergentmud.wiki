@@ -1,6 +1,6 @@
 # INSTRUCTIONS
 
-This configuration uses docker-compose to start up EmergentMUD, MongoDB, an nginx reverse proxy to handle incoming HTTPS connections, and a [Let's Encrypt](https://letsencrypt.org) agent to automatically renew your SSL certificate before it expires.
+This configuration uses docker-compose to start up EmergentMUD, PostgreSQL, an nginx reverse proxy to handle incoming HTTPS connections, and a [Let's Encrypt](https://letsencrypt.org) agent to automatically renew your free SSL certificate before it expires.
 
 To run this, I have a directory with docker-compose.yaml in it. You don't actually need the MUD's source code since you're just going to pull the Docker container from Docker Hub. If you have a customized version of EmergentMUD you will need to pull your container from wherever you host it (Docker Hub, AWS ECR, Quay.io, etc.)
 
@@ -24,8 +24,9 @@ That will start everything "detached" but also follow the logs, so it looks the 
 /nginx/templates/nginx.tmpl  <-- template for nginx virtual host configurations (see below)
 
 /emergentmud/
-/emergentmud/secrets.env     <-- contains the MUD's secrets
-/emergentmud/mongo/          <-- contains all of MongoDB's files (you can leave it empty)
+/emergentmud/secrets.env     <-- contains the MUD's secrets (see secrets.env.sample in git)
+/emergentmud/postgres.env    <-- contains the database's secrets (see https://hub.docker.com/_/postgres/)
+/emergentmud/postgres/       <-- contains all of PostgreSQL's files (you can leave it empty)
 ```
 
 ## docker-compose.yaml
@@ -98,13 +99,14 @@ services:
      - LETSENCRYPT_HOST=[your mud name here].com,www.[your mud name here].com
      - LETSENCRYPT_EMAIL=[your email address here]
 
-  # EmergentMUD stores its data in MongoDB, using Spring Data.
-  mongo:
-    image: mongo
+  # EmergentMUD stores its data in PostgreSQL, using Spring Data.
+  postgres:
+    image: postgres:9.6
     ports:
-     - "27017"
+     - "5432"
+    env_file: ./emergentmud/postgres.env
     volumes:
-     - ./emergentmud/mongo:/data/db
+     - ./emergentmud/postgres:/var/lib/postgresql/data
 ```
 
 ## nginx.tmpl
