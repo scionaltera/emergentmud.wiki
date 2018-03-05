@@ -22,3 +22,11 @@ If you want to run your own copy of EmergentMUD there are probably a thousand th
 
 ## Debugging
 The Docker image produced by the Gradle build is already set up to enable the remote debugging port on port 5005. I use IDEA for development, which makes it very easy to [set up a remote debug profile](http://stackoverflow.com/questions/21114066/attach-intellij-idea-debugger-to-a-running-java-process). Once you're attached, you can set breakpoints and inspect variables to your heart's content.
+
+If you need to make the PostgreSQL Docker image produce logs of all the SQL queries it executes, here's an easy way to do it. Run the following SQL statement.
+
+```sql
+ALTER ROLE emergentmud SET log_statement TO 'all';
+```
+
+Then reconnect all connections to the database. If you're using Docker Compose, that would be `Ctrl+C` then `docker-compose up` **without** doing `docker-compose down`. That will restart EmergentMUD without clearing the database first. The altered role will make all connections for user `emergentmud` log every statement they execute. When you restart the PostgreSQL container the setting will be removed and you'll have to do it again.
