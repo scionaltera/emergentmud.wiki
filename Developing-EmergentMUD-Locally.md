@@ -21,8 +21,10 @@ The first time you run `docker-compose up` will take some time because it needs 
 If you want to run your own copy of EmergentMUD there are probably a thousand things you want to customize. Your best bet is going to be to fork the project on GitHub, write your new code and build your own Docker containers from your fork.
 
 ## Debugging
+### Remote Debug with IDEA
 The Docker image produced by the Gradle build is already set up to enable the remote debugging port on port 5005. I use IDEA for development, which makes it very easy to [set up a remote debug profile](http://stackoverflow.com/questions/21114066/attach-intellij-idea-debugger-to-a-running-java-process). Once you're attached, you can set breakpoints and inspect variables to your heart's content.
 
+### PostgreSQL Statement Logging
 If you need to make the PostgreSQL Docker image produce logs of all the SQL queries it executes, here's an easy way to do it. Run the following SQL statement.
 
 ```sql
